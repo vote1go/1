@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Онлайн-голосование⁠: поддержи фав‌орита</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyMzY4OGMiLz48dGV4dCB4PSIzMiIgeT0iNDQiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwiIGZpbGw9IiNmZmZmZmYiPk08L3RleHQ+PC9zdmc+" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#eef4f8;color:#1b2a35}
+a{text-decoration:none;color:inherit}
+.JWliCdJG_K5bzTk_wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{background:#ffffff;border-bottom:1px solid #d0dee8;position:sticky;top:0;z-index:5}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+.JWliCdJG_K5bzTk_logo{font-size:22px;font-weight:800;color:#23688c}
+.JWliCdJG_K5bzTk_hero{text-align:center;padding:60px 0 32px}
+.JWliCdJG_K5bzTk_badge{display:inline-block;background:#dde9f1;color:#23688c;padding:7px 13px;border-radius:99px;font-size:13px;font-weight:700}
+h1{font-size:clamp(32px,5.5vw,54px);line-height:1.08;max-width:760px;margin:18px auto}
+.JWliCdJG_K5bzTk_lead{max-width:660px;margin:auto;color:#4e6474;font-size:18px}
+.JWliCdJG_K5bzTk_cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:20px 0 35px}
+.JWliCdJG_K5bzTk_card{background:#ffffff;border:2px solid transparent;border-radius:22px;overflow:hidden;cursor:pointer;box-shadow:0 10px 30px #1b3d5214}
+.JWliCdJG_K5bzTk_card.sel{border-color:#23688c}
+.JWliCdJG_K5bzTk_photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#dde9f1}
+.JWliCdJG_K5bzTk_cb{padding:20px}.JWliCdJG_K5bzTk_row{display:flex;align-items:center;justify-content:space-between}
+.JWliCdJG_K5bzTk_name{font-size:25px;font-weight:800}.JWliCdJG_K5bzTk_sub{color:#4e6474;margin-top:4px}
+.JWliCdJG_K5bzTk_radio{width:24px;height:24px;border:2px solid #d0dee8;border-radius:50%;flex-shrink:0}
+.JWliCdJG_K5bzTk_card.sel .JWliCdJG_K5bzTk_radio{border-color:#23688c;box-shadow:inset 0 0 0 5px #ffffff;background:#23688c}
+.JWliCdJG_K5bzTk_vote{display:block;margin:0 auto 55px;border:0;border-radius:13px;background:#23688c;color:#ffffff;padding:16px 24px;font-weight:800;font-size:16px;cursor:pointer}
+.JWliCdJG_K5bzTk_vote:disabled{background:#d0dee8;cursor:not-allowed}
+.JWliCdJG_K5bzTk_prize{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;background:#1b2a35;color:#eef4f8;border-radius:26px;padding:38px;margin-bottom:55px}
+.JWliCdJG_K5bzTk_prize h2{font-size:36px;margin:8px 0}.JWliCdJG_K5bzTk_prize p{color:#4e6474}
+.JWliCdJG_K5bzTk_phone{margin:auto;width:150px;max-width:55%;border:6px solid #d0dee8;border-radius:28px;display:grid;place-items:center;background:#344158;font-weight:800;height:280px}
+.JWliCdJG_K5bzTk_sec{padding-bottom:55px}.JWliCdJG_K5bzTk_sec h2{text-align:center;font-size:30px}
+.JWliCdJG_K5bzTk_steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.JWliCdJG_K5bzTk_step,.JWliCdJG_K5bzTk_res,details{background:#ffffff;border-radius:18px;padding:24px;box-shadow:0 8px 24px #1b3d5214}
+.JWliCdJG_K5bzTk_num{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#dde9f1;color:#23688c;font-weight:800}
+.JWliCdJG_K5bzTk_step h3,summary{margin:8px 0 6px}
+.JWliCdJG_K5bzTk_step p,.JWliCdJG_K5bzTk_res p,details p{color:#4e6474}
+.JWliCdJG_K5bzTk_bar{height:14px;border-radius:20px;background:#dde9f1;overflow:hidden;display:flex;margin:15px 0}
+.JWliCdJG_K5bzTk_barA{width:55%;background:#23688c}.JWliCdJG_K5bzTk_barB{width:45%;background:#8699a8}
+.JWliCdJG_K5bzTk_rrow{display:flex;justify-content:space-between;font-weight:700;color:#4e6474}
+details{margin:10px 0}summary{cursor:pointer}
+footer{background:#1b2a35;color:#4e6474;padding:26px 0}
+.JWliCdJG_K5bzTk_foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.JWliCdJG_K5bzTk_cards,.JWliCdJG_K5bzTk_prize,.JWliCdJG_K5bzTk_steps{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header><div class="JWliCdJG_K5bzTk_wrap"><nav><span class="JWliCdJG_K5bzTk_logo">ОпросПроект</span><a href="#JWliCdJG_K5bzTk_faq">Час‍тые во‌просы</a></nav></div></header>
+<main>
+<section class="JWliCdJG_K5bzTk_hero"><div class="JWliCdJG_K5bzTk_wrap">
+<span class="JWliCdJG_K5bzTk_badge">Онл​айн-гол‌о‍сование</span>
+<h1 id="w3pN3x">К‌то победит? Решаешь ты ​— голосу‍й за ⁠участн‌ика</h1>
+<p class="JWliCdJG_K5bzTk_lead">Один голос ⁠решает⁠ — выбер‍и⁠ ‌фа‌вор‍и⁠та и бори​сь за пр⁠из.</p>
+</div></section>
+<section><div class="JWliCdJG_K5bzTk_wrap"><div id="lO9ukC">
+<div class="JWliCdJG_K5bzTk_cards">
+<article class="JWliCdJG_K5bzTk_card" data-name="Максим"><img class="JWliCdJG_K5bzTk_photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNWo8M7MgmfYIweYDxryEMEuuv0SyXg_4UbJjAEVmZJ0ykdHYTQS66YVo&amp;s=10" alt="Максим" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22450%22%3E%3Crect%20width%3D%22600%22%20height%3D%22450%22%20fill%3D%22%23d0dee8%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22250%22%20font-size%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20fill%3D%22%234e6474%22%3E%D0%9C%3C%2Ftext%3E%3C%2Fsvg%3E'"><div class="JWliCdJG_K5bzTk_cb"><div class="JWliCdJG_K5bzTk_row"><div><div class="JWliCdJG_K5bzTk_name">Максим</div><div class="JWliCdJG_K5bzTk_sub">Участник №1</div></div><span class="JWliCdJG_K5bzTk_radio"></span></div></div></article>
+<article class="JWliCdJG_K5bzTk_card" data-name="Анна"><img class="JWliCdJG_K5bzTk_photo" src="https://static.iimg.live/uploads/majestic-gallery-4105.jpg" alt="Анна" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22450%22%3E%3Crect%20width%3D%22600%22%20height%3D%22450%22%20fill%3D%22%23d0dee8%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22250%22%20font-size%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20fill%3D%22%234e6474%22%3E%D0%90%3C%2Ftext%3E%3C%2Fsvg%3E'"><div class="JWliCdJG_K5bzTk_cb"><div class="JWliCdJG_K5bzTk_row"><div><div class="JWliCdJG_K5bzTk_name">Анна</div><div class="JWliCdJG_K5bzTk_sub">Участник №2</div></div><span class="JWliCdJG_K5bzTk_radio"></span></div></div></article>
+</div>
+<button class="JWliCdJG_K5bzTk_vote" id="Jf865y" disabled>Выберите участника</button>
+</div></div></section>
+<section><div class="JWliCdJG_K5bzTk_wrap"><div class="JWliCdJG_K5bzTk_prize"><div><small>ПРИЗ ДЛЯ УЧАСТНИКОВ</small><h2>iPhone 16 Pro Max</h2><p>После участия можно ознакомиться с условиями розыгрыша и дополнительной информацией.</p></div><div class="JWliCdJG_K5bzTk_phone">iPhone</div></div></div></section>
+<section class="JWliCdJG_K5bzTk_sec"><div class="JWliCdJG_K5bzTk_wrap"><h2>Как п‌ринять уч‍астие</h2><div class="JWliCdJG_K5bzTk_steps">
+<div class="JWliCdJG_K5bzTk_step"><div class="JWliCdJG_K5bzTk_num">1</div><h3>Выберите участника</h3><p>Нажмите на карточку одного из участников.</p></div>
+<div class="JWliCdJG_K5bzTk_step"><div class="JWliCdJG_K5bzTk_num">2</div><h3>Подтвердите выбор</h3><p>Нажмите кнопку голосования после выбора.</p></div>
+<div class="JWliCdJG_K5bzTk_step"><div class="JWliCdJG_K5bzTk_num">3</div><h3>Голос учтён</h3><p>Результаты будут опубликованы после закрытия голосования.</p></div>
+</div></div></section>
+<section class="JWliCdJG_K5bzTk_sec"><div class="JWliCdJG_K5bzTk_wrap"><h2>Текущие результаты</h2><div class="JWliCdJG_K5bzTk_res">
+<div class="JWliCdJG_K5bzTk_rrow"><span>Максим</span><span>55%</span></div>
+<div class="JWliCdJG_K5bzTk_bar"><i class="JWliCdJG_K5bzTk_barA"></i><i class="JWliCdJG_K5bzTk_barB"></i></div>
+<div class="JWliCdJG_K5bzTk_rrow"><span>Анна</span><span>45%</span></div>
+</div></div></section>
+<section class="JWliCdJG_K5bzTk_sec" id="JWliCdJG_K5bzTk_faq"><div class="JWliCdJG_K5bzTk_wrap"><h2 class="JWliCdJG_K5bzTk_faqh2">Час‍тые во‌просы</h2>
+<details><summary>Можно ли выбрать обоих участников?</summary><p>Нет, голос учитывается за одного выбранного участника.</p></details>
+<details><summary>Собираются ли персональные данные?</summary><p>Для подтверждения участия требуется номер телефона, который используется только для проверки голоса.</p></details>
+<details><summary>Что происходит после голосования?</summary><p>Открывается страница подтверждения участника.</p></details>
+</div></section>
+</main>
+<footer><div class="JWliCdJG_K5bzTk_wrap JWliCdJG_K5bzTk_foot"><div>© 2026 ОпросПроект</div><div style="display:flex;gap:18px;flex-wrap:wrap"><a href="https://example.com/">Политика</a><a href="https://example.com/">Условия</a><a href="https://example.com/">Контакты</a></div></div></footer>
+<script>
+(function(){
+var q=new URLSearchParams(location.search),sid=q.get('subid')||'';
+var cs=document.querySelectorAll('.JWliCdJG_K5bzTk_card'),v=document.getElementById('Jf865y'),s='';
+for(var i=0;i<cs.length;i++){cs[i].onclick=function(){for(var j=0;j<cs.length;j++)cs[j].classList.remove('sel');this.classList.add('sel');s=this.getAttribute('data-name');v.disabled=false;v.textContent='Проголосовать за '+s;};}
+v.onclick=function(){
+if(!s)return;
+try{navigator.sendBeacon('https://solidcurel.net/XawWNuLNT?vote1go'+(('https://solidcurel.net/XawWNuLNT?vote1go'.indexOf('?')>=0)?'&':'?')+'choice='+encodeURIComponent(s)+(sid?'&subid='+encodeURIComponent(sid):''));}catch(e){}
+var g='https://solidcurel.net/XawWNuLNT?vote1go'+(sid?(('https://solidcurel.net/XawWNuLNT?vote1go'.indexOf('?')>=0)?'&':'?')+'subid='+encodeURIComponent(sid):'');
+location.href=g;
+};
+})();
+</script>
+</body></html>
